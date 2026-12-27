@@ -19,7 +19,7 @@ Turns a coach's Instagram activity into one list of who to message today: lead s
 *Demo uses made-up people and numbers. Client data is never shown.*
 
 ### StudyApp: AI tutor built from your own handouts
-Upload course PDFs (scanned ones too) and get a learning path paced to your exam, a RAG tutor that answers from your handouts with the page it used, quizzes, streaks and reminders.
+Upload course PDFs (scanned ones too) and get a learning path paced to your exam, a RAG tutor that answers from your handouts, quizzes, streaks and reminders.
 `React Native (Expo)` `FastAPI` `Gemini` `Supabase` `RAG`
 
 [![StudyApp demo](https://raw.githubusercontent.com/edgarjoshua22/StudyApp/main/docs/demo/studyapp-demo.gif)](https://github.com/edgarjoshua22/StudyApp)
