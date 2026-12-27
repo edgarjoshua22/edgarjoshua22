@@ -1,4 +1,4 @@
-# Hi, I'm Edgar 👋
+# Hi, I'm Edgar
 
 **AI engineer and automation developer** based in the Philippines, working remote.
 I build RAG chatbots over business documents, lead and CRM automations, AI agent systems, and websites for local businesses.
