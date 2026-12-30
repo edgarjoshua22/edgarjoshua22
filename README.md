@@ -4,11 +4,19 @@
 I build RAG chatbots over business documents, lead and CRM automations, AI agent systems, and websites for local businesses.
 Electronics engineering background (BS EE, UPLB), currently working as an AI trainer, reviewing and correcting AI outputs.
 
+**Portfolio:** [ed-hernandez.onrender.com](https://ed-hernandez.onrender.com)
+
 **Stack:** Python · JavaScript/TypeScript · FastAPI · React · React Native · Supabase · Qdrant · Inngest · Gemini · Claude API · Make.com · n8n · ManyChat · Google Apps Script · Cloudflare Workers · Docker
 
 ---
 
 ## Featured projects
+
+### Common-Grounds Café: my old café, rebuilt as a website
+Scroll one latte from bean to table, then turn the menu in 3D, put your name on the cup and order for pickup. The café in Los Baños was real and has closed. This is a concept site and its payments are tests.
+`Astro` `TypeScript` `WebGL` `Node` `SQLite` `Blender`
+
+[![Common-Grounds Café demo](https://raw.githubusercontent.com/edgarjoshua22/edgarjoshua22/main/demo/common-grounds-demo.gif)](https://ed-hernandez.onrender.com)
 
 ### IG Lead Engine: Instagram CRM for a fitness coach
 Turns a coach's Instagram activity into one list of who to message today: lead stages, next steps, one-tap welcome DMs and weekly numbers. The coach still presses send.
